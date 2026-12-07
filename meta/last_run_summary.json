@@ -1,19 +1,19 @@
 {
   "symbol": "fUSD",
-  "start_ms": 1796607390881,
-  "end_ms": 1796609190881,
-  "start_utc": "2026-12-07T01:36:30.881000+00:00",
-  "end_utc": "2026-12-07T02:06:30.881000+00:00",
+  "start_ms": 1796640877118,
+  "end_ms": 1796642677118,
+  "start_utc": "2026-12-07T10:54:37.118000+00:00",
+  "end_utc": "2026-12-07T11:24:37.118000+00:00",
   "candle_key_used": "trade:1m:fUSD:a30:p2:p30",
   "lookback_min": 30,
   "fetched": {
-    "trades_rows": 272,
-    "candles_rows": 29,
+    "trades_rows": 176,
+    "candles_rows": 25,
     "funding_stats_rows": 1
   },
   "new_written": {
-    "trades_rows": 272,
-    "candles_rows": 29,
+    "trades_rows": 176,
+    "candles_rows": 25,
     "funding_stats_rows": 1
   }
 }
